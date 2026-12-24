@@ -1,0 +1,15 @@
+<table class="table"  id="<%= dom_id friend %>">
+
+   <tbody>
+   <% if friend.user == current_user %>
+  <%# if friend.user == current_user %>
+    <tb>
+      <td><%= friend.first_name %> <%= friend.last_name %></td>
+      <td><%= friend.email %>
+      <td><%= friend.number %></td>
+      <td><%= friend.twitter %></td>
+       <td><%= link_to "View Friend", friend, class:"btn btn-secondary" %></td>
+    </tb>
+    <% end %>
+  </tbody>
+</table>

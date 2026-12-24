@@ -1,0 +1,13 @@
+<table class="table"  id="<%= dom_id all_friends %>">
+<tbody>
+    <tb>
+      <td>
+      <%= link_to "#{all_friends.first_name} #{all_friends.last_name}", friend_path(all_friends), class:"" %>
+      </td>
+      <td><%= all_friends.email %>
+      <td><%= all_friends.number %></td>
+      <td><%= all_friends.twitter %></td>
+      <td><%= link_to "View all_friends", friend_path(all_friends  ), class:"btn btn-secondary" %></td>
+    </tb>
+  </tbody>
+</table>

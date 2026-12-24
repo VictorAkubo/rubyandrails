@@ -1,0 +1,20 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Friends" %>
+<h1>All Friends</h1>
+<table class="table">
+<thead>
+    <tr>
+       <th scope="col">Name</th>
+      <th scope="col">Email</th>
+      <th scope="col">Number</th>
+      <th scope="col">Twitter</th>
+       <th scope="col">Action</th>
+    </tr>
+  </thead>
+  <% @friends.each do |all_friends| %>
+    <%= render "friends/my_friend", all_friends:all_friends%>
+  <% end %>
+</table>
+
+<%= link_to "New friend", new_friend_path, class:"btn btn-secondary" %>
